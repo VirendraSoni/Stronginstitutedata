@@ -1,0 +1,28 @@
+{
+  "banners": [
+    {
+      "image": "https://i.imgur.com/img1.jpg",
+      "link": "https://link1.com"
+    },
+    {
+      "image": "https://i.imgur.com/img2.jpg",
+      "link": "https://link2.com"
+    },
+    {
+      "image": "https://i.imgur.com/img3.jpg",
+      "link": "https://link3.com"
+    },
+    {
+      "image": "https://i.imgur.com/img4.jpg",
+      "link": "https://link4.com"
+    },
+    {
+      "image": "https://i.imgur.com/img5.jpg",
+      "link": "https://link5.com"
+    },
+    {
+      "image": "https://i.imgur.com/img6.jpg",
+      "link": "https://link6.com"
+    }
+  ]
+}
